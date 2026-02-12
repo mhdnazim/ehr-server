@@ -4,10 +4,10 @@
   "description": "Express TypeScript server with dot notation structure",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "nodemon --exec ts-node src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "start:dev": "npm run dev",
+    "dev": "node init && nodemon --exec ts-node src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "start:dev": "node init && npm run dev",
     "type-check": "tsc --noEmit"
   },
   "keywords": [
@@ -25,6 +25,7 @@
     "helmet": "^8.1.0",
     "mongoose": "^9.0.1",
     "morgan": "^1.10.1",
+    "node-fetch": "^3.3.2",
     "zod": "^4.3.6"
   },
   "devDependencies": {
